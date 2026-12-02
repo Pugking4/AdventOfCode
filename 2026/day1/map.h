@@ -23,5 +23,6 @@ entry* m_set(map* m, int key, int value);
 void m_print(map* m);
 
 void m_extract_max(map *m, int *key, int *value);
+void m_extract_min(map *m, int *key, int *value);
 
 #endif //DAY1_MAP_H

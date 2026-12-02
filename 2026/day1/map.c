@@ -82,3 +82,23 @@ void m_extract_max(map *m, int *key, int *value) {
 	max_prev->next = current_max->next;
 	free(current_max);
 }
+
+void m_extract_min(map *m, int *key, int *value) {
+	entry *e = m->head;
+	entry *e_prev = e;
+	entry *current_min = e;
+	entry *min_prev = NULL;
+	while (e != NULL) {
+		if (e->value < current_min->value) {
+			current_min = e;
+			min_prev = e_prev;
+		}
+		e_prev = e;
+		e = e->next;
+	}
+
+	*value = current_min->value;
+	*key = current_min->key;
+	min_prev->next = current_min->next;
+	free(current_min);
+}

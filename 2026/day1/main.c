@@ -27,5 +27,14 @@ int main(void) {
 		running_product *= k;
 	}
 	printf("%d\n", running_product);
+
+	running_product = 1;
+	for (int i = 0; i < 3; i++) {
+		int k, v;
+		m_extract_min(m, &k, &v);
+		printf("k: %d, v: %d\n", k, v);
+		running_product *= k;
+	}
+	printf("%d\n", running_product);
 	return 0;
 }
